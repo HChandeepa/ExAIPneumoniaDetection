@@ -23,7 +23,7 @@ The notebook implements an end-to-end workflow covering:
 
 ## Dataset
 
-The notebook is configured for the **Chest X-Ray Images (Pneumonia)** dataset by Paul Mooney, commonly distributed through Kaggle.
+The notebook is configured for the **Chest X-Ray Images (Pneumonia)** dataset by Kermany.
 
 The notebook expects the dataset to have this directory structure:
 
