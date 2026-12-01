@@ -111,12 +111,4 @@ pneumonia-xai/
 - High classification metrics alone do not demonstrate clinical utility.
 - External validation, clinical review, calibration analysis and prospective evaluation would be required before any clinical use.
 
-## Citation
 
-If you use this implementation, please cite this repository and the original dataset. Add the relevant paper citation here when a manuscript describing this work is published.
-
-## Author
-
-**[Your Name]**
-
-Add your preferred academic affiliation, email address, Google Scholar profile and ORCID here if you want them displayed publicly.
