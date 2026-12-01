@@ -86,16 +86,6 @@ Training all models and running the explainability experiments can require subst
 
 The notebook records the package versions from its original execution environment. The `requirements.txt` file provides the principal Python dependencies; exact compatibility can depend on the runtime and GPU environment.
 
-## Repository structure
-
-```text
-pneumonia-xai/
-├── pneumonia_xai.ipynb
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
 ## Reproducibility and interpretation
 
 - The notebook sets random seeds and enables TensorFlow deterministic operations where supported.
